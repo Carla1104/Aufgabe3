@@ -57,7 +57,7 @@ public class arrZahlen {
         }
     }
 
-    public static int[] Subtraction(int[] a, int ziffer) {
+    public static int[] Division(int[] a, int ziffer) {
         int n = a.length;
         int [] ergebniss = new int[n];
 

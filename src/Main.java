@@ -12,5 +12,5 @@ void main() {
     int[] a3 = {2, 3, 6, 0, 0, 0, 0, 0, 0};
     System.out.println("Multiplikation mit: " + Arrays.toString(Multiplikation(a3, 2)));
 
-    System.out.println("Subtraktion: " + Arrays.toString(Subtraction(a3, 2)));
+    System.out.println("Division: " + Arrays.toString(Division(a3, 2)));
 }
